@@ -1,6 +1,6 @@
 cask "epher" do
-  version "0.9.42"
-  sha256 "50ec50fc6c3b12574cfb7a975800eb5bdf0f528ca6b893c80885c11eb35dd46d"
+  version "0.9.43"
+  sha256 "84b018a14df439df1e990653b4cda98bd377602c2f289bd49361b2620cae57c1"
 
   url "https://github.com/upyesp/epher/releases/download/v#{version}/epher-macos-aarch64.dmg"
   name "epher"
